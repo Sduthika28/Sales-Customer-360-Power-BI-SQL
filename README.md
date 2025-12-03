@@ -1,4 +1,4 @@
-# Sales-Customer-360 — Power BI + SQL
+# Sales-Customer-360 — Power BI + SQL + DAX
 
 A complete analytics project on the Brazilian Olist e-commerce dataset, delivering customer and sales insights with interactive Power BI dashboards and reproducible SQL. The repository includes a `.pbix` dashboard, an overview README, and a `Customer_query.sql` script with data prep and KPI logic.
 
@@ -87,6 +87,7 @@ A complete analytics project on the Brazilian Olist e-commerce dataset, deliveri
 - Build a reusable BI stack from raw tables to business-ready visuals.
 - Demonstrate SQL data modeling, cleansing, and feature engineering for analytics.
 - Provide executive-style dashboards for quick decisions on customers and sales.
+
 
 
 
